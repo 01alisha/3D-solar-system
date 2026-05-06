@@ -70,10 +70,10 @@ Navigate between planets, zoom into Jupiter's moons, watch Saturn's rings shimme
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/shubhamydvv/3D-Solar-system.git
+git clone https://github.com/01alisha/3D-solar-system.git
 
 # 2. Navigate into the project
-cd 3D-Solar-system
+cd 3D-solar-system
 
 # 3. Install dependencies
 npm install
@@ -225,8 +225,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ## 👤 Author
 
 <p align="center">
-  <a href="https://github.com/shubhamydvv">
-    <img src="https://img.shields.io/badge/GitHub-shubhamydvv-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://github.com/01alisha">
+    <img src="https://img.shields.io/badge/GitHub-01alisha-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
